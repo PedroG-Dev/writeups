@@ -23,7 +23,7 @@ Cada writeup incluye el razonamiento, las herramientas usadas y un apartado fina
 
 | Máquina | Dificultad | SO | Técnicas | Writeup |
 | --- | --- | --- | --- | --- |
-| FirstHacking | 🟢 Muy fácil | Linux | Explotación de backdoor | [Ver](dockerlabs/nombremaquina1/README.md) |
+| FirstHacking | 🟢 Muy fácil | Linux | Explotación de backdoor | [Ver](dockerlabs/FirstHacking/README.md) |
 
 
 ## 📦 Hack The Box
