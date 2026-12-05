@@ -76,10 +76,12 @@ id
 ![privilegios](img/06-privilegios.png)
 
 ## 6. Conclusiones
+
 - **Lo aprendido:**
 	- Enumeración de servicios y versiones en los puertos abiertos con nmap.
 	- Búsqueda de vulnerabilidades conocidas de un servicio en la base de datos local de Exploit-DB con searchsploit, y análisis del código del exploit para comprender su funcionamiento.
 	- Explotación manual de la vulnerabilidad, reproduciendo paso a paso lo que automatiza el exploit.
+   
 - **Mitigación:** cómo se habría evitado cada fallo.
 	- **Actualizar el servicio**: es la medida principal. La versión 2.3.4 contiene un backdoor malicioso conocido; actualizar a una versión oficial y limpia de vsftpd elimina la vulnerabilidad de raíz.
 	- **Exponer solo lo necesario**: si el servicio FTP no es imprescindible, deshabilitarlo o cerrar el puerto 21 reduce la superficie de ataque.
