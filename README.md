@@ -5,7 +5,7 @@ Cada writeup incluye el razonamiento, las herramientas usadas y un apartado fina
 
 > Solo publico writeups de máquinas retiradas o de plataformas que lo permiten.
 
-**Autor:** [Pedro G] · [LinkedIn](https://linkedin.com/in/tu-usuario) · [Portfolio](https://tu-usuario.github.io)
+**Autor:** Pedro G · [LinkedIn](https://linkedin.com/in/tu-usuario) · [Portfolio](https://tu-usuario.github.io)
 
 ---
 
