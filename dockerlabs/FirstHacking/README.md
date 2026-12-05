@@ -12,7 +12,7 @@ Inicio el contenedor Docker con la máquina después de darle los permisos perti
 sudo bash auto_deploy.sh firsthacking.tar
 ```
 
-![[Pasted image 20261205185858.png]]
+![Despliegue](img/01-despliegue.png)
 
 La máquina queda accesible en la IP 172.17.0.2.
 
@@ -22,7 +22,7 @@ Compruebo conectividad .
 ping -c 4 172.17.0.2
 ```
 
-![[Pasted image 20261205190335.png]]
+![ping](img/02-ping.png)
 
 ## 2. Reconocimiento
 
@@ -32,7 +32,7 @@ Lanzo un escaneo completo con nmap para identificar todos los puertos abiertos d
 nmap -sVC -p- -n 172.17.0.2 -oN nmap
 ```
 
-![[Pasted image 20261205191625.png]]
+![nmap](img/03-nmap.png)
 
 El escaneo revela un único puerto abierto, el **21 (FTP)**, servido por **vsftpd 2.3.4** sobre un sistema **Unix**. Al tratarse del único punto de entrada, centro aquí toda la enumeración. Me llama especialmente la atención la versión concreta del servicio, que investigo a continuación.
 
@@ -44,7 +44,7 @@ Utilizo searchsploit para consultar en la base de datos local de Exploit-DB si e
 searchsploit vsftpd 2.3.4
 ```
 
-![[Pasted image 20261205194917.png]]
+![searchsploit](img/04-searchsploit.png)
 
 Encuentro una vulnerabilidad conocida para esta versión, llamada **"vsftpd 2.3.4 - Backdoor Command Execution"**, que puede explotarse tanto de forma manual como con la herramienta Metasploit.
 ## 4. Explotación (acceso inicial)
@@ -54,7 +54,7 @@ Encuentro una vulnerabilidad conocida para esta versión, llamada **"vsftpd 2.3.
 - **Pasos:**
 - Primero activo el backdoor conectándome por netcat al puerto 21 e introduzco un usuario terminado en `:)`:
 
-![[Pasted image 20261205201559.png]]
+![nc](img/05-nc.png)
 
 - Con el backdoor activado, me conecto mediante netcat al puerto 6200, que ha quedado abierto a la escucha:
 
@@ -73,7 +73,7 @@ id
 
 **Resultado:** acceso como root.
 
-![[Pasted image 20261205202124.png]]
+![privilegios](img/06-privilegios.png)
 
 ## 6. Conclusiones
 - **Lo aprendido:**
