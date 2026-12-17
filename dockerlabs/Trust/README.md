@@ -145,7 +145,7 @@ sudo -l
 En la captura se puede ver que mario puede ejecutar vim como root.
 Investigando un poco veo que hay una técnica llamada GTFOBins con la que se puede lanzar una shell como root. Vim no es solo un editor, desde dentro de vim se pueden lanzar comandos del sistema. Y si vim se ejecuta como root cualquier comando lanzado desde dentro de vim también se ejecuta como root.
 
-![Privilegios](img/010-privilegios.png)
+![Privilegios](img/10-privilegios.png)
 
 Ejecuto el comando `sudo vim -c ':!/bin/bash'`, que abre vim como root y lanza de inmediato una shell bash con esos privilegios. Confirmo el acceso con `id` y `whoami`: el `uid=0(root)` verifica que hemos escalado a **root** con éxito.
 
