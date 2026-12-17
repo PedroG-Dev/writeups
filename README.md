@@ -13,7 +13,7 @@ Cada writeup incluye el razonamiento, las herramientas usadas y un apartado fina
 
 | Plataforma | Resueltas |
 | --- | --- |
-| DockerLabs | 1 |
+| DockerLabs | 2 |
 | Hack The Box | 0 |
 | TryHackMe | 0 |
 
@@ -24,6 +24,7 @@ Cada writeup incluye el razonamiento, las herramientas usadas y un apartado fina
 | Máquina | Dificultad | SO | Técnicas | Writeup |
 | --- | --- | --- | --- | --- |
 | FirstHacking | 🟢 Muy fácil | Linux | Explotación de backdoor | [Ver](dockerlabs/FirstHacking/README.md) |
+| Trust | 🟢 Muy fácil | Linux | Fuerza bruta | [Ver](dockerlabs/Trust/README.md) |
 
 
 ## 📦 Hack The Box
